@@ -3,46 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Salah Digital Marketing</title>
+    <title>Salah Marketing Agency | Growth & Engagement Solutions</title>
     <style>
-        body { font-family: Arial, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
-        .container { background: #ffffff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); max-width: 450px; width: 100%; text-align: center; }
-        h1 { color: #333; font-size: 24px; margin-bottom: 10px; }
-        p { color: #666; font-size: 14px; line-height: 1.5; }
-        form { margin-top: 20px; text-align: left; }
-        label { display: block; margin-bottom: 5px; font-weight: bold; color: #444; font-size: 13px; }
-        input[type="text"], input[type="tel"] { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
-        button { width: 100%; background-color: #0066cc; color: white; padding: 12px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; font-weight: bold; }
-        button:hover { background-color: #0052a3; }
-        .disclaimer { font-size: 11px; color: #777; margin-top: 15px; text-align: left; line-height: 1.4; }
-        .footer { margin-top: 25px; font-size: 12px; color: #aaa; border-top: 1px solid #eee; padding-top: 15px; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background-color: #f8f9fa; }
+        header { background: #0f172a; color: #fff; padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { font-size: 22px; color: #38bdf8; }
+        nav a { color: #fff; text-decoration: none; margin-left: 20px; font-size: 14px; }
+        .hero { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; padding: 80px 5%; text-align: center; }
+        .hero h2 { font-size: 36px; margin-bottom: 15px; }
+        .hero p { font-size: 18px; max-width: 600px; margin: 0 auto 25px; color: #94a3b8; }
+        .btn-primary { background: #0284c7; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; }
+        .services { padding: 60px 5%; max-width: 1100px; margin: 0 auto; text-align: center; }
+        .services h3 { font-size: 28px; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .card h4 { color: #0f172a; margin-bottom: 10px; }
+        .subscribe-section { background: #e2e8f0; padding: 60px 5%; text-align: center; margin-top: 40px; }
+        .subscribe-box { background: white; padding: 40px; border-radius: 10px; max-width: 500px; margin: 0 auto; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .subscribe-box h4 { font-size: 22px; margin-bottom: 10px; }
+        .subscribe-box p { font-size: 14px; color: #64748b; margin-bottom: 20px; }
+        .form-group { text-align: left; margin-bottom: 15px; }
+        .form-group label { display: block; font-size: 12px; font-weight: bold; margin-bottom: 5px; }
+        .form-group input { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 4px; }
+        .opt-in-check { font-size: 12px; color: #475569; text-align: left; margin-bottom: 15px; display: flex; gap: 10px; align-items: flex-start; }
+        .opt-in-check input { margin-top: 3px; }
+        .btn-submit { width: 100%; background: #0f172a; color: white; border: none; padding: 12px; font-size: 15px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        .disclaimer { font-size: 11px; color: #94a3b8; text-align: left; margin-top: 15px; line-height: 1.4; }
+        footer { background: #0f172a; color: #64748b; text-align: center; padding: 20px; font-size: 13px; }
     </style>
 </head>
 <body>
 
-<div class="container">
-    <h1>Salah Digital Marketing</h1>
-    <p>Subscribe to receive exclusive promotional updates, offers, and marketing insights via SMS.</p>
-    
-    <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-        <label for="name">Full Name</label>
-        <input type="text" id="name" name="name" placeholder="John Doe" required>
-        
-        <label for="phone">Phone Number</label>
-        <input type="tel" id="phone" name="phone" placeholder="+1234567890" required>
-        
-        <button type="submit">Subscribe for Updates</button>
-        
-        <div class="disclaimer">
-            * By providing your phone number and clicking subscribe, you agree to receive promotional and marketing SMS messages from Salah Digital Marketing. Consent is not a condition of purchase. Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> to unsubscribe at any time.
-        </div>
-    </form>
+<header>
+    <h1>Salah Marketing</h1>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#subscribe">Updates</a>
+    </nav>
+</header>
 
-    <div class="footer">
-        &copy; 2026 Salah Digital Marketing. All rights reserved. <br>
-        <a href="#" style="color: #0066cc; text-decoration: none;">Privacy Policy</a> | <a href="#" style="color: #0066cc; text-decoration: none;">Terms of Service</a>
+<section class="hero">
+    <h2>Data-Driven Digital Marketing Solutions</h2>
+    <p>We help businesses build customer engagement, improve retention, and execute compliant marketing strategies.</p>
+    <a href="#services" class="btn-primary">Explore Services</a>
+</section>
+
+<section class="services" id="services">
+    <h3>Our Expertise</h3>
+    <div class="grid">
+        <div class="card">
+            <h4>Campaign Strategy</h4>
+            <p>Designing target audience campaigns focused on conversion and customer lifetime value.</p>
+        </div>
+        <div class="card">
+            <h4>Customer Engagement</h4>
+            <p>Implementing Opt-In SMS and notification channels for direct, authorized client communication.</p>
+        </div>
+        <div class="card">
+            <h4>Analytics & Growth</h4>
+            <p>Tracking performance metrics to optimize marketing campaigns and overall ROI.</p>
+        </div>
     </div>
-</div>
+</section>
+
+<section class="subscribe-section" id="subscribe">
+    <div class="subscribe-box">
+        <h4>Subscribe for VIP Marketing Insights</h4>
+        <p>Get optional marketing updates, tips, and promotional offers sent directly to your phone.</p>
+        
+        <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+1234567890" required>
+            </div>
+
+            <div class="opt-in-check">
+                <input type="checkbox" id="consent" required>
+                <label for="consent">I agree to receive recurring automated marketing SMS messages from Salah Marketing. Consent is not a condition of purchase.</label>
+            </div>
+
+            <button type="submit" class="btn-submit">Opt-In for Updates</button>
+
+            <div class="disclaimer">
+                * Message and data rates may apply. Reply <strong>STOP</strong> at any time to cancel your subscription. Reply HELP for assistance.
+            </div>
+        </form>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Salah Marketing Agency. All Rights Reserved. | <a href="#" style="color: #94a3b8;">Privacy Policy</a>
+</footer>
 
 </body>
 </html>
